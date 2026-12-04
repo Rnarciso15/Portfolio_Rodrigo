@@ -1,49 +1,20 @@
-# Portefólio — Rodrigo Narciso
+# Rodrigo Narciso · Developer portfolio
 
-Portefólio pessoal desenvolvido para apresentar os meus projetos, competências técnicas e evolução como programador.
+A responsive Blazor WebAssembly portfolio for personal and academic software projects. The site presents project summaries, technical interests and contact links. The application uses C#, .NET 10, HTML, CSS and JavaScript.
 
-## Sobre mim
+## Explore the projects
 
-Sou programador com especial interesse no ecossistema .NET, desenvolvimento web, bases de dados e arquitetura de software. Gosto de criar aplicações completas, desde a modelação do domínio e persistência de dados até à interface e documentação.
+[Stand-up](https://github.com/Rnarciso15/Stand-up) covers automotive management across an API and three client platforms. [GearUp](https://github.com/Rnarciso15/GearUp) demonstrates JWT sign-in and protected routes in Blazor.
 
-Trabalho principalmente com C#, ASP.NET Core, Blazor, Entity Framework Core, SQL Server, SQLite, Java, HTML, CSS e JavaScript.
+## Preview locally
 
-## Conteúdo
+Install the .NET 10 SDK. From the repository root:
 
-- Apresentação e competências técnicas
-- Seleção de projetos pessoais e académicos
-- Tecnologias e áreas de interesse
-- Formas de contacto
-
-## Tecnologias do portefólio
-
-- .NET 10 e Blazor WebAssembly
-- HTML e CSS
-- JavaScript
-- Design responsivo
-
-## Executar localmente
-
-### Pré-requisitos
-
-- SDK .NET 10
-- Git
-
-### Instalação
-
-```bash
-git clone https://github.com/Rnarciso15/Portfolio_Rodrigo.git
-cd Portfolio_Rodrigo
-dotnet restore
+```sh
+dotnet build Portfolio_Rodrigo.slnx
 dotnet run --project Portfolio_Rodrigo/Portfolio_Rodrigo
 ```
 
-## Projetos em destaque
+Open the URL printed by the development server.
 
-- [Stand-up](https://github.com/Rnarciso15/Stand-up) — sistema de gestão automóvel com várias interfaces.
-- [GearUp](https://github.com/Rnarciso15/GearUp) — aplicação Blazor com autenticação JWT.
-
-## Contacto
-
-- [GitHub](https://github.com/Rnarciso15)
-- [LinkedIn](https://www.linkedin.com/in/rodrigo-narciso-21886a304/)
+[GitHub profile](https://github.com/Rnarciso15) · [LinkedIn](https://www.linkedin.com/in/rodrigo-narciso-21886a304/)
